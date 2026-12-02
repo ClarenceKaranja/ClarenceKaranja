@@ -65,11 +65,5 @@ What I work with:
 ## GitHub stats
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ClarenceKaranja&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=009EDB&icon_color=009EDB" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ClarenceKaranja&layout=compact&hide_border=true&langs_count=8&title_color=009EDB" alt="Top languages" />
-</div>
-
-<div align="center">
-<sub>Views are my own.</sub><br/>
-<img src="https://komarev.com/ghpvc/?username=ClarenceKaranja&color=009EDB&style=flat-square&label=Profile+views" alt="Profile views" />
+<img src="https://streak-stats.demolab.com/?user=ClarenceKaranja&hide_border=true&ring=009EDB&fire=009EDB&currStreakLabel=009EDB" alt="GitHub streak" />
 </div>
