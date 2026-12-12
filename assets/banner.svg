@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Clarence Karanja. Data systems for forests, wildlife and trade">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06100d"/>
+      <stop offset=".65" stop-color="#0b2620"/>
+      <stop offset="1" stop-color="#12372e"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e4b36a" stop-opacity=".95"/>
+      <stop offset=".55" stop-color="#c9892f" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#c9892f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7fd3b4" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#7fd3b4"/>
+      <stop offset="1" stop-color="#e4b36a"/>
+    </linearGradient>
+    <g id="ele">
+      <path d="M8 46c0-16 12-28 30-28 6 0 10 1 14 3 4-4 10-6 16-5 10 2 15 11 14 21-1 5-3 8-3 12v19h-7V55c-2 1-4 1-6 1v12h-7V57H34v11h-7V57h-4v11h-7V54c-4-1-8-4-8-8z"/>
+      <path d="M86 40c4 6 4 14 1 22 0 3 2 6 5 6-5 2-9-1-10-5" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <style>
+      .t{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
+      .name{font-size:58px;font-weight:700;fill:#eef7f2;letter-spacing:.5px;opacity:0;animation:up 1.2s .2s cubic-bezier(.22,1,.36,1) forwards}
+      .tag{font-size:21px;fill:#7fd3b4;opacity:0;animation:up 1.2s .7s cubic-bezier(.22,1,.36,1) forwards}
+      .chip{font-size:13px;fill:#bfe3d6;letter-spacing:2px;opacity:0;animation:up 1s 1.1s ease forwards}
+      .trend{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3.2s 1s ease-out forwards}
+      .dot{opacity:0;animation:pop .5s 4s ease forwards}
+      .star{animation:tw 3s ease-in-out infinite}
+      .s2{animation-delay:1s}.s3{animation-delay:2s}
+      .herd{animation:walk 38s -22s linear infinite}
+      .sunglow{animation:breathe 6s ease-in-out infinite;transform-origin:960px 190px}
+      @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+      @keyframes draw{to{stroke-dashoffset:0}}
+      @keyframes pop{to{opacity:1}}
+      @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+      @keyframes walk{from{transform:translateX(1250px)}to{transform:translateX(-300px)}}
+      @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#sky)"/>
+  <g fill="#bfe3d6">
+    <circle class="star" cx="120" cy="40" r="1.4"/><circle class="star s2" cx="300" cy="70" r="1.1"/>
+    <circle class="star s3" cx="520" cy="30" r="1.3"/><circle class="star" cx="700" cy="60" r="1"/>
+    <circle class="star s2" cx="1080" cy="40" r="1.4"/><circle class="star s3" cx="860" cy="28" r="1"/>
+  </g>
+  <circle class="sunglow" cx="960" cy="190" r="120" fill="url(#sun)"/>
+
+  <!-- data trend rising over the savannah -->
+  <path class="trend" d="M640 196 L700 180 L750 188 L800 160 L850 166 L900 134 L950 140 L1010 104 L1060 112 L1120 76" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="dot" cx="1120" cy="76" r="6" fill="#e4b36a"/>
+  <circle class="dot" cx="1120" cy="76" r="12" fill="none" stroke="#e4b36a" stroke-opacity=".4"/>
+
+  <!-- hills and acacias -->
+  <path d="M0 230 C160 210 330 226 520 216 S880 196 1060 214 S1160 208 1200 210 V300 H0Z" fill="#0f2d25"/>
+  <g fill="#0a221c">
+    <path d="M0 252 C220 238 420 256 660 244 S1060 230 1200 240 V300 H0Z"/>
+    <path d="M884 246 l3 -46 l-13 -12 l2 -1.5 l13 11 l1 -7 l12 -10 l2 1.5 l-12 12 l-2 52 Z"/>
+    <path d="M820 192 c12 -14 80 -22 124 -13 c24 5 32 11 10 15 c-34 6 -108 6 -132 4 c-11 -1 -9 -4 -2 -6 Z"/>
+    <path d="M196 254 l2 -30 l-8 -8 l1.5 -1 l8 7 l.5 -4 l7 -6 l1.5 1 l-7 7 l-1 34 Z"/>
+    <path d="M152 218 c8 -8 52 -13 80 -7 c14 3 18 7 4 9 c-22 3 -66 3 -80 1 c-7 -1 -6 -2 -4 -3 Z"/>
+  </g>
+  <g class="herd" fill="#081a15" color="#081a15">
+    <use href="#ele" transform="translate(0 196) scale(.62)"/>
+    <use href="#ele" transform="translate(70 214) scale(.38)"/>
+    <use href="#ele" transform="translate(130 200) scale(.55)"/>
+  </g>
+  <path d="M0 274 C300 262 600 280 900 268 S1140 262 1200 266 V300 H0Z" fill="#06100d"/>
+
+  <text class="t chip" x="64" y="70">NAIROBI · DATA · MONITORING · ML</text>
+  <text class="t name" x="62" y="132">Clarence Karanja</text>
+  <text class="t tag" x="64" y="170">I turn field data into decisions for forests, wildlife and trade.</text>
+</svg>

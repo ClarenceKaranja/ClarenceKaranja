@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="How I work: collect in the field, govern the data, model it, put decisions on a dashboard">
+  <defs>
+    <style>
+      .t{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
+      .h{font-size:19px;font-weight:700;fill:#eef7f2}
+      .s{font-size:13px;fill:#93aaa1}
+      .n{font-size:12px;font-weight:700;fill:#06100d}
+      .card{fill:#11231e;stroke:#22403a;stroke-width:1.5}
+      .step{opacity:0;animation:in .8s cubic-bezier(.22,1,.36,1) forwards}
+      .a1{animation-delay:.2s}.a2{animation-delay:.7s}.a3{animation-delay:1.2s}.a4{animation-delay:1.7s}
+      .flow{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
+      .pulse{animation:pulse 2.4s ease-in-out infinite}
+      @keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+      @keyframes flow{to{stroke-dashoffset:-28}}
+      @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+    </style>
+  </defs>
+  <rect width="1200" height="170" rx="14" fill="#0a1613"/>
+  <g stroke="#7fd3b4" stroke-width="2" fill="none" stroke-linecap="round">
+    <path class="flow" d="M283 85 H317"/><path class="flow" d="M573 85 H607"/><path class="flow" d="M863 85 H897"/>
+  </g>
+  <g class="step a1"><rect class="card" x="20" y="25" width="263" height="120" rx="12"/>
+    <circle cx="52" cy="57" r="14" fill="#7fd3b4"/><text class="t n" x="52" y="61" text-anchor="middle">1</text>
+    <text class="t h" x="76" y="63">Collect</text><text class="t s" x="40" y="98">Field forms and monitors:</text><text class="t s" x="40" y="118">KoboToolbox, EarthRanger</text></g>
+  <g class="step a2"><rect class="card" x="317" y="25" width="256" height="120" rx="12"/>
+    <circle cx="349" cy="57" r="14" fill="#7fd3b4"/><text class="t n" x="349" y="61" text-anchor="middle">2</text>
+    <text class="t h" x="373" y="63">Govern</text><text class="t s" x="337" y="98">Clean, check and document</text><text class="t s" x="337" y="118">so the numbers can be trusted</text></g>
+  <g class="step a3"><rect class="card" x="607" y="25" width="256" height="120" rx="12"/>
+    <circle cx="639" cy="57" r="14" fill="#7fd3b4"/><text class="t n" x="639" y="61" text-anchor="middle">3</text>
+    <text class="t h" x="663" y="63">Model</text><text class="t s" x="627" y="98">Python, R, SQL, XGBoost,</text><text class="t s" x="627" y="118">forecasting and clustering</text></g>
+  <g class="step a4"><rect class="card" x="897" y="25" width="283" height="120" rx="12"/>
+    <circle cx="929" cy="57" r="14" fill="#e4b36a"/><text class="t n" x="929" y="61" text-anchor="middle">4</text>
+    <text class="t h" x="953" y="63">Decide</text><text class="t s" x="917" y="98">Dashboards and web apps</text><text class="t s" x="917" y="118">that programme teams use</text>
+    <circle class="pulse" cx="1152" cy="57" r="5" fill="#e4b36a"/></g>
+</svg>
