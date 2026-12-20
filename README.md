@@ -1,76 +1,57 @@
-<!-- Draft for github.com/ClarenceKaranja/ClarenceKaranja. Colours match the personal website (forest #12372e, mint #7fd3b4, amber #c9892f). -->
-
 <div align="center">
 
-<img src="assets/banner.svg" alt="Clarence Karanja. I turn field data into decisions for forests, wildlife and trade." width="100%" />
+<a href="https://clarencekaranja.netlify.app/"><img src="assets/banner.svg" width="880" alt="Clarence Karanja, data analyst in Nairobi. I turn raw data into decisions people can use."></a>
 
-<a href="https://clarencekaranja.netlify.app/"><img src="https://img.shields.io/badge/Website-12372e?style=flat-square&logo=googlechrome&logoColor=7fd3b4" alt="Website" /></a> <a href="https://www.linkedin.com/in/clarencekaranja"><img src="https://img.shields.io/badge/LinkedIn-12372e?style=flat-square&logo=linkedin&logoColor=7fd3b4" alt="LinkedIn" /></a> <a href="mailto:clarencemkaranja@gmail.com"><img src="https://img.shields.io/badge/Email-12372e?style=flat-square&logo=gmail&logoColor=7fd3b4" alt="Email" /></a>
+<a href="https://clarencekaranja.netlify.app/"><img src="assets/button-website.svg" height="40" alt="Website"></a>&nbsp;
+<a href="https://www.linkedin.com/in/clarencekaranja"><img src="assets/button-linkedin.svg" height="40" alt="LinkedIn"></a>
 
 </div>
 
 ### How I work
 
-<img src="assets/pipeline.svg" alt="Collect, govern, model, decide" width="100%" />
+<div align="center">
+
+<img src="assets/step-1.svg" width="400" alt="Step 1, collect: forms, field and public data.">
+<img src="assets/step-2.svg" width="400" alt="Step 2, govern: clean, check and document.">
+<img src="assets/step-3.svg" width="400" alt="Step 3, model: forecast, group and explain.">
+<img src="assets/step-4.svg" width="400" alt="Step 4, decide: dashboards teams can use.">
+
+</div>
 
 ### Right now
 
-- **Thesis:** an XGBoost model that predicts gaps between what African countries report as exports and what their partners report as imports (mirror trade data). MSc Data Analytics, KCA University.
-- **Work:** data monitoring for environmental-crime programmes at UNODC: forest monitoring in Uganda and the WIRE 2026 forum.
-- **Learning:** large language models and agent tools.
+- **Thesis:** an XGBoost model of the gaps between what African countries report as exports and what their partners report as imports (mirror trade data). MSc Data Analytics, KCA University.
+- **Work:** Data Monitoring Officer at UNODC. I build reporting pipelines, set up field data collection and make Power BI dashboards.
+- **Learning:** large language models.
 
 ### Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-**[WIRE 2026 website](https://github.com/ClarenceKaranja/wire-2026-website)**<br/>
-Site for an international wildlife-enforcement meeting, live at [wireforum.org](https://wireforum.org).<br/>
-<sub>Astro · TypeScript · Cloudflare Workers</sub>
+<a href="https://github.com/ClarenceKaranja/SDG1-Global-Poverty-Prediction-and-Inequality-Mapping"><img src="assets/card-sdg1.svg" width="400" alt="Poverty forecast, SDG 1. Projects the global extreme poverty rate five years ahead. Python, ARIMA."></a>
+<a href="https://github.com/ClarenceKaranja/SDG3-Disease-Outbreak-Forecasting-and-Health-Equity-Assessment"><img src="assets/card-sdg3.svg" width="400" alt="Health forecasts, SDG 3. Deaths from non-communicable diseases in four countries. Python, Random Forest."></a>
+<a href="https://github.com/ClarenceKaranja/ROBUST-PORTFOLIO-OPTIMIZATION-WITH-RISK-DECAY"><img src="assets/card-portfolio.svg" width="400" alt="Portfolio optimisation. Tests what changes when risk fades over time. Python, Monte Carlo simulation."></a>
+<a href="https://github.com/ClarenceKaranja/wire-2026-website"><img src="assets/card-wire.svg" width="400" alt="WIRE 2026 website. Website for an international forum held in Nairobi. Astro, TypeScript, Cloudflare."></a>
 
-</td>
-<td width="50%" valign="top">
+</div>
 
-**[Multilingual speech recognition](https://github.com/ClarenceKaranja/Multilingual-Speech-Recognition-and-Translation-System)**<br/>
-Transcribes and translates speech across languages.<br/>
-<sub>Python · Whisper</sub>
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**[Disease outbreak forecasting (SDG 3)](https://github.com/ClarenceKaranja/SDG3-Disease-Outbreak-Forecasting-and-Health-Equity-Assessment)**<br/>
-Forecasts outbreaks and looks at who is left behind.<br/>
-<sub>Time series · Jupyter</sub>
-
-</td>
-<td valign="top">
-
-**[Robust portfolio optimisation](https://github.com/ClarenceKaranja/ROBUST-PORTFOLIO-OPTIMIZATION-WITH-RISK-DECAY)**<br/>
-Portfolios that account for risk that changes over time.<br/>
-<sub>Optimisation · risk modelling</sub>
-
-</td>
-</tr>
-</table>
+The WIRE site is live at [wireforum.org](https://wireforum.org). The health forecasts cover India, Angola, Kenya and Nigeria.
 
 <details>
 <summary><b>More projects</b></summary>
 
 | Project | What it does | Methods |
 |---|---|---|
-| [Food insecurity clustering (SDG 2)](https://github.com/ClarenceKaranja/SDG2-Food-Insecurity-Clustering-and-Nutritional-Gap-Analysis) | Groups countries by food insecurity and nutrition gaps | Clustering |
-| [Poverty prediction (SDG 1)](https://github.com/ClarenceKaranja/SDG1-Global-Poverty-Prediction-and-Inequality-Mapping) | Predicts poverty and maps inequality | Supervised learning, mapping |
-| [Supply chain optimisation](https://github.com/ClarenceKaranja/Supply-Chain-Optimization-Analysis) | Analyses a supply chain to improve how it runs | Optimisation, analysis |
+| [Food insecurity clustering (SDG 2)](https://github.com/ClarenceKaranja/SDG2-Food-Insecurity-Clustering-and-Nutritional-Gap-Analysis) | Groups countries by their rates of undernourishment | DBSCAN clustering, ANOVA |
+| [Supply chain analysis](https://github.com/ClarenceKaranja/Supply-Chain-Optimization-Analysis) | Explores supply-chain data and predicts stock levels and transport costs | Regression |
 
 </details>
 
 ### Tools
 
-<a href="#"><img src="https://skillicons.dev/icons?i=python,r,postgres,ts,js,html,css,astro,cloudflare,git&theme=dark" alt="Python, R, SQL, TypeScript, JavaScript, HTML, CSS, Astro, Cloudflare, Git" /></a>
+<div align="center">
 
-<sub>Also: pandas · NumPy · scikit-learn · XGBoost · Spark · Hadoop · Jupyter · KoboToolbox · EarthRanger</sub>
+<img src="assets/tools-analysis.svg" width="400" alt="Analysis tools: Python, R, SQL, Power BI, pandas, scikit-learn, XGBoost, Spark and Jupyter.">
+<img src="assets/tools-field-and-web.svg" width="400" alt="Field and web tools: KoboToolbox, EarthRanger, TypeScript, JavaScript, Astro, Cloudflare and Git.">
 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:0b6e5c,100:0b2620" width="100%" alt="" />
+</div>
