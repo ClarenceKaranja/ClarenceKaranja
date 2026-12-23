@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://clarencekaranja.netlify.app/"><img src="assets/banner.svg" width="880" alt="Clarence Karanja, data specialist in Nairobi. I turn raw data into decisions people can use."></a>
+<a href="https://clarence-karanja.pages.dev/"><img src="assets/banner.svg" width="880" alt="Clarence Karanja, data specialist in Nairobi. I turn raw data into decisions people can use."></a>
 
-<a href="https://clarencekaranja.netlify.app/"><img src="assets/button-website.svg" height="40" alt="Website"></a>&nbsp;
+<a href="https://clarence-karanja.pages.dev/"><img src="assets/button-website.svg" height="40" alt="Website"></a>&nbsp;
 <a href="https://www.linkedin.com/in/clarencekaranja"><img src="assets/button-linkedin.svg" height="40" alt="LinkedIn"></a>
 
 </div>
@@ -22,6 +22,7 @@
 
 - **Thesis:** an XGBoost model of the gaps between what African countries report as exports and what their partners report as imports (mirror trade data). MSc Data Analytics, KCA University.
 - **Work:** Data Monitoring Officer at UNODC. I build reporting pipelines, set up field data collection and make Power BI dashboards.
+- **Education:** MSc Data Analytics (in progress), KCA University. BSc Statistics and Computer Science, Technical University of Mombasa.
 - **Learning:** large language models.
 
 ### Selected work
