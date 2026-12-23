@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://clarence-karanja.pages.dev/"><img src="assets/banner.svg" width="880" alt="Clarence Karanja, data specialist in Nairobi. I turn raw data into decisions people can use."></a>
+<a href="https://clarencekaranja.com/"><img src="assets/banner.svg" width="880" alt="Clarence Karanja, data specialist in Nairobi. I turn raw data into decisions people can use."></a>
 
-<a href="https://clarence-karanja.pages.dev/"><img src="assets/button-website.svg" height="40" alt="Website"></a>&nbsp;
+<a href="https://clarencekaranja.com/"><img src="assets/button-website.svg" height="40" alt="Website"></a>&nbsp;
 <a href="https://www.linkedin.com/in/clarencekaranja"><img src="assets/button-linkedin.svg" height="40" alt="LinkedIn"></a>
 
 </div>
